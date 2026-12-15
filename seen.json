@@ -12,7 +12,7 @@
   "Ved Klosteret 6, 1. tv, 2100 København Ø": "rented",
   "Nygårdsvej 16, 2. tv, 2100 København Ø": "rented",
   "Falkoner Alle 12B, 4. th, 2000 Frederiksberg": "rented",
-  "Strandboulevarden 61, 5. th, 2100 København Ø": "available",
+  "Strandboulevarden 61, 5. th, 2100 København Ø": "reserved",
   "Bjelkes Allé 18A, 5., 2200 København N": "reserved",
   "Sortedam Dossering 45, 5. tv, 2200 København N": "reserved",
   "Sundbyvester Plads 7, 4. th, 2300 København S": "reserved",
@@ -82,5 +82,6 @@
   "Nørrebrogade 28, 3., 2200 København N": "rented",
   "Dantes Plads 4, 4. th, 1556 København V": "available",
   "Bjelkes Allé 18, 5., 2200 København N": "reserved",
-  "Jagtvej 183, 4. tv, 2100 København Ø": "available"
+  "Jagtvej 183, 4. tv, 2100 København Ø": "available",
+  "Rodosvej 3, 1. th, 2300 København S": "reserved"
 }
